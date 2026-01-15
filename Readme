@@ -1,0 +1,14 @@
+The Databricks Lakehouse Platform dramatically simplifies data streaming to deliver real-time analytics, machine learning and applications on one platform. In this demo, we’ll present how the Databricks Lakehouse provides streaming capabilities to ingest and analyze clickstream data (typically from message queues such as Kafka).
+
+Sessionization is the process of finding time-bounded user sessions from a flow of events, grouping all events happening around the same time (e.g., number of clicks, pages most viewed, etc.)
+
+Understanding sessions is critical for a lot of use cases:
+
+Detect cart abandonment in your online shot, and automatically trigger marketing actions as a follow-up to increase your sales
+Build better attribution models for your affiliation, based on the user actions during each session
+Understand the user journey in your website, and provide a better experience to increase your user retention
+In this demo, we will:
+
+Ingest data from Kafka
+Save the data as Delta tables, ensuring quality and performance at scale
+Compute user sessions based on activity
